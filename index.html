@@ -139,6 +139,15 @@
   .flash .s-label { animation: flash .9s ease 2; }
   @keyframes flash { 50% { filter: brightness(1.6); } }
 
+
+  /* channel logo, bottom right, sitting in the warning strip's row */
+  .channel {
+    position: absolute; right: 48px; bottom: calc(var(--lift) + 2px);
+    height: 36px; width: auto; z-index: 5;
+    filter: drop-shadow(0 2px 6px rgba(0,0,0,0.45));
+  }
+  .strip .s-detail { padding-right: 120px; }
+
   /* test mode badge: never appears on the production URL */
   .testbadge {
     display: none; position: absolute; top: calc(24px + var(--lift)); left: 48px;
@@ -174,6 +183,8 @@
     </div>
     <div class="accent"></div>
   </div>
+
+  <img class="channel" src="itsgee.png" alt="" onerror="this.style.display='none'">
 
   <div class="strip" id="strip">
     <div class="hazard"></div>
